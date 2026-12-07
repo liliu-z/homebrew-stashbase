@@ -1,8 +1,8 @@
 cask "stashbase" do
   arch arm: "arm64", intel: "x64"
-  version "2.19.4"
-  sha256 arm: "dea5eeb16f7295b97fe7c4670b920ecfa70582e341365135c02e07597021a392",
-         intel: "c6e4341ecbef4b1b762cab8001f9fdb1f02e3d2a5e2f8b8772aea51efaac834a"
+  version "2.19.5"
+  sha256 arm: "e6f95dec0900b0f35d020b64c095c57a68ef2419bc75e33cda709a9542cc6476",
+         intel: "50df97234aa3743bb87acaa901bef10f0ca38701c4fac6f3f70bb88e4cd05b6e"
 
   url "https://github.com/liliu-z/stashbase/releases/download/v#{version}/StashBase-#{version}-mac-#{arch}.dmg"
   name "StashBase"
